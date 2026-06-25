@@ -1,0 +1,975 @@
+text,label
+"URGENT! Verify your account now",1
+"Your bank account has been suspended",1
+"Click here to claim your prize",1
+"Meeting scheduled for tomorrow",0
+"Project report attached",0
+"Happy Birthday!",0
+"Team meeting at 3 PM",0
+"Submit assignment before Friday",0
+"Your password will expire in 24 hours. Click here to login and confirm your identity immediately",1
+"Congratulations! You have won $5000. Claim your prize now before it expires",1
+"Security alert: Unusual login detected on your account. Verify your credentials at http://secure-login.fake.com",1
+"Dear customer, your payment failed. Update your billing information urgently to avoid service suspension",1
+"Your OTP is 847291. Do not share this code with anyone",0
+"Please find the quarterly report attached for your review",0
+"Reminder: dentist appointment on Thursday at 2 PM",0
+"Can we reschedule our call to next week?",0
+"Thanks for your help on the presentation yesterday",0
+"IRS notice: You owe back taxes. Pay immediately or face legal action",1
+"Your package delivery failed. Click here to update your address and reschedule",1
+"Apple ID locked due to suspicious activity. Verify your account now",1
+"Netflix payment declined. Update your payment method within 24 hours",1
+"Your Microsoft account will be deleted unless you confirm your password today",1
+"Free iPhone giveaway! Enter your details to claim your reward",1
+"Bank transfer pending. Login to approve the transaction",1
+"Your account has been compromised. Reset your password immediately",1
+"Urgent: CEO needs you to purchase gift cards and send the codes ASAP",1
+"PayPal: Your account is limited. Confirm your identity to restore access",1
+"Amazon order confirmation for item you did not purchase. Dispute now",1
+"Your subscription will renew at $99.99. Cancel here if this was not you",1
+"Crypto investment opportunity - double your money in 48 hours",1
+"Your social security number has been flagged. Call this number immediately",1
+"DocuSign: You have a document waiting. Review and sign now",1
+"Your university account requires verification before grades are released",1
+"FedEx: Customs fee required for your shipment. Pay now to release package",1
+"Your email storage is full. Upgrade now or lose all your messages",1
+"LinkedIn: Someone viewed your profile 15 times. See who clicked here",1
+"Your credit card was charged $899. Dispute this transaction immediately",1
+"Windows license expired. Call support to avoid data loss",1
+"Your tax refund of $2847 is ready. Submit bank details to receive payment",1
+"Hi team, please review the updated project timeline in the shared folder",0
+"Lunch plans this Friday? Let me know if you are free",0
+"Your library book is due back on March 15",0
+"Parent-teacher conference scheduled for next Tuesday at 4 PM",0
+"Invoice #4521 has been paid. Thank you for your business",0
+"Your order #78234 has shipped. Track your package on our website",0
+"Reminder: team standup every morning at 9 AM",0
+"Please submit your timesheet by end of day Friday",0
+"Welcome to the company! Your onboarding session is Monday at 10 AM",0
+"Your gym membership renews next month. No action needed unless you wish to cancel",0
+"Class cancelled today due to instructor illness",0
+"Here are the photos from last weekends hiking trip",0
+"Your prescription is ready for pickup at the pharmacy",0
+"Monthly newsletter: community events and local updates",0
+"Your flight to Boston departs at 6:45 AM from Gate B12",0
+"Thank you for registering for the webinar. Join link is below",0
+"Your car service appointment is confirmed for Saturday at 11 AM",0
+"New comment on your shared document: Budget Proposal 2026",0
+"Your electricity bill for February is now available in your account portal",0
+"Reminder: submit expense reports before the payroll deadline",0
+"Your password was successfully changed. If you did not make this change, contact support",0
+"Your two-factor authentication code is 392847. Valid for 10 minutes",0
+"Office will be closed Monday for the holiday",0
+"Please review and approve the vacation request from Sarah",0
+"Your subscription renewal confirmation - no action required",0
+"Team building event next Thursday. RSVP by Wednesday",0
+"Your application status has been updated. Log in to your account to view details",0
+"Weekly sync notes from todays meeting are attached",0
+"Your hotel reservation at Marriott is confirmed for April 3-5",0
+"Parking permit renewal reminder for the upcoming semester",0
+"Your WiFi password for guest network is posted on the bulletin board",0
+"Congratulations on completing the training module",0
+"Your dental cleaning is scheduled for June 10 at 9:30 AM",0
+"Please bring your ID to the front desk for badge pickup",0
+"Your refund of $34.99 has been processed to your original payment method",0
+"New assignment posted on the course portal. Due date is April 20",0
+"Your Spotify receipt for Premium subscription - $10.99/month",0
+"Reminder: performance review self-assessment due next Friday",0
+"Your Uber receipt for trip on March 8 - total $18.42",0
+"Book club meeting moved to the library conference room",0
+"Your cloud storage backup completed successfully last night",0
+"Please confirm your attendance for the annual company picnic",0
+"Your student loan payment of $250 was received. Thank you",0
+"New message from your professor regarding the midterm exam",0
+"Your Amazon order has been delivered to your front porch",0
+"IT maintenance window scheduled for Sunday 2-4 AM. Brief outage expected",0
+"Your parking ticket payment of $25 was confirmed",0
+"Volunteer sign-up sheet for the charity event is now open",0
+"Your Zoom meeting with the client is at 3 PM today",0
+"Please update your emergency contact information in HR portal",0
+"Your credit score update is available - no significant changes this month",0
+"Reminder: bring laptop charger for tomorrows workshop",0
+"Your GitHub pull request was approved and merged",0
+"Campus shuttle schedule updated for spring semester",0
+"Your insurance claim #8834 is being processed. We will contact you within 5 business days",0
+"Free money transfer waiting! Enter your bank details to receive $3000",1
+"Your DHL shipment is held at customs. Pay $2.99 processing fee to release",1
+"WhatsApp: Your account will be deactivated. Verify your phone number now",1
+"Your Google Drive will be deleted in 48 hours. Upgrade storage immediately",1
+"Wells Fargo alert: Suspicious wire transfer blocked. Confirm your identity",1
+"Your iCloud storage is full. Click to upgrade or lose your photos forever",1
+"Chase Bank: Your debit card has been locked. Call 1-800-FAKE-NOW to unlock",1
+"Your Netflix account is on hold. Update payment within 12 hours",1
+"Coinbase: Unauthorized login attempt. Secure your wallet now",1
+"Your eBay account requires immediate verification to prevent suspension",1
+"USPS: Package could not be delivered. Confirm your address and pay redelivery fee",1
+"Your Spotify Premium will be cancelled. Re-enter payment details to continue",1
+"Bank of America: Confirm your SSN to restore online banking access",1
+"Your Instagram account violated community guidelines. Appeal within 24 hours",1
+"Microsoft 365 subscription expired. Renew now or lose all your files",1
+"Your Venmo account is restricted. Verify identity to send and receive money",1
+"AT&T: Your bill is overdue. Pay now to avoid service disconnection",1
+"Your Dropbox shared link expired. Login to restore access to important files",1
+"Walmart: Your order requires address verification. Click to confirm delivery",1
+"Your TikTok account will be banned. Verify age and identity immediately",1
+"Stripe: Payout of $4,500 pending. Confirm bank account to receive funds",1
+"Your Zoom account password was reset by an unknown device. Secure account now",1
+"Verizon: Free iPhone upgrade available. Limited time - claim yours today",1
+"Your Steam account has a pending trade. Confirm login to complete transaction",1
+"Costco membership renewal failed. Update credit card to avoid cancellation",1
+"Your Uber account payment method declined. Update now or lose ride history",1
+"Southwest Airlines: Flight change requires fee payment. Confirm booking",1
+"Your Adobe Creative Cloud trial ends today. Enter payment info to keep access",1
+"Target: Your RedCard was used for $1,247 purchase. Dispute if unauthorized",1
+"Your Discord account flagged for spam. Verify email to avoid permanent ban",1
+"IRS refund of $3,421 pending. Submit W-2 verification form immediately",1
+"Your Cash App received $500 from unknown sender. Claim before expiration",1
+"Best Buy: Your Geek Squad protection plan needs renewal. Pay $49.99 now",1
+"Your Ring doorbell detected motion. View footage - login required",1
+"Starbucks rewards account locked. Reset password to redeem your points",1
+"Your DoorDash account has unpaid balance. Pay $23.50 to restore ordering",1
+"HMRC: Tax rebate of £842 approved. Provide bank details for direct deposit",1
+"Your PayPal sent $750 to unknown recipient. Cancel transaction immediately",1
+"Spectrum: Internet service suspended. Pay outstanding balance to reconnect",1
+"Your eToro account has open positions at risk. Login to manage your portfolio",1
+"Southwest Rapid Rewards: 50,000 bonus points expiring. Activate now",1
+"Your Bitwarden vault export is ready. Download before link expires in 1 hour",1
+"Shopify: Your store payment failed. Update billing or lose your online shop",1
+"Your Grubhub order from restaurant you never visited. Report fraud now",1
+"Capital One: Unusual purchase of $2,899 at electronics store. Confirm or deny",1
+"Your Slack workspace will be deleted. Upgrade to paid plan within 48 hours",1
+"Robinhood: Your account requires updated tax information. Submit W-9 now",1
+"Your Canva Pro subscription payment failed. Update card to keep your designs",1
+"Experian: Your credit report shows new accounts. Review suspicious activity",1
+"Your Twitch account linked to unauthorized Prime subscription. Cancel now",1
+"Booking.com: Your reservation was cancelled. Rebook and pay deposit immediately",1
+"Your LastPass master password needs reset due to security breach",1
+"Zelle transfer of $1,200 failed. Verify recipient details to complete payment",1
+"Your Hulu account shared with unknown device in Nigeria. Secure account now",1
+"TurboTax: Your refund is delayed. Verify identity with SSN and bank routing number",1
+"Your OpenAI API key was exposed publicly. Rotate credentials immediately at fake-openai.com",1
+"Your GitLab account has pending merge requests from unknown collaborators. Review now",1
+"Square: Chargeback of $890 initiated on your account. Submit evidence within 24 hours",1
+"Your Notion workspace export contains sensitive data. Download before deletion",1
+"Klarna: Payment of $156 overdue. Pay now to avoid collection agency referral",1
+"Your Signal account registration detected on new device. Confirm or revoke access",1
+"Wise transfer pending approval. Login with full bank credentials to authorize",1
+"Your Figma team subscription expires tomorrow. Renew to prevent project loss",1
+"Coinbase Earn: Complete survey and receive free Bitcoin. Limited spots available",1
+"Your Duolingo streak will reset unless you upgrade to Super Duolingo today",1
+"Airbnb: Your host payout of $2,340 is on hold. Verify tax information now",1
+"Your MongoDB Atlas cluster will be terminated. Upgrade plan to prevent data loss",1
+"Stripe Atlas: Your business incorporation documents need signature. Sign now",1
+"Your Heroku apps will be deleted. Add payment method to continue free tier",1
+"AWS billing alert: $847 charge on your account. Dispute unauthorized usage",1
+"Your Twilio account balance is negative. Add funds to restore SMS service",1
+"SendGrid: Your API key was used to send 50,000 spam emails. Reset immediately",1
+"Your Mailchimp account suspended for policy violation. Appeal within 12 hours",1
+"Cloudflare: Your domain will expire in 24 hours. Renew now to avoid downtime",1
+"Your DigitalOcean droplet has been compromised. Secure server immediately",1
+"Namecheap: Domain transfer initiated without your authorization. Cancel now",1
+"Your Vercel deployment failed due to billing issue. Update payment method",1
+"Supabase: Database export ready. Download backup before project deletion",1
+"Your Render service is being shut down. Migrate data within 6 hours",1
+"Linear: Your workspace trial ended. Upgrade to keep access to project history",1
+"Your Sentry error quota exceeded. Upgrade plan or lose error monitoring",1
+"Datadog: Unusual API usage detected. Verify account to prevent suspension",1
+"Your Postman collection was shared publicly. Revoke access and change API keys",1
+"Auth0: Suspicious login from Russia detected. Reset all user passwords now",1
+"Your Okta SSO session expired. Re-authenticate with admin credentials",1
+"PagerDuty: Critical incident assigned to you. Acknowledge within 5 minutes",1
+"Your Jira account will be deactivated. Confirm employment status with HR portal link",1
+"Confluence: Space export contains confidential data. Download before admin deletion",1
+"Your Salesforce org has unpaid invoices. Pay balance to restore CRM access",1
+"HubSpot: Contact list exported by unknown user. Review security settings",1
+"Your Zendesk trial expires today. Enter credit card to keep customer tickets",1
+"Intercom: Your chat widget was disabled. Renew subscription to restore service",1
+"Your Freshdesk account has 500 unread tickets. Upgrade plan to manage volume",1
+"Calendly: Your booking link was flagged as spam. Verify account to restore scheduling",1
+"Your Loom video was viewed 10,000 times. Upgrade to see viewer analytics",1
+"Miro: Board shared with external users contains sensitive data. Review access",1
+"Your Airtable base exceeds free limits. Upgrade or lose 3 months of data",1
+"Monday.com: Your workspace will be archived. Export data before deadline",1
+"Your Asana project deadline passed. Upgrade to premium for extended storage",1
+"Trello: Board backup failed. Verify payment to restore automatic backups",1
+"Your ClickUp workspace has unauthorized integrations. Review and revoke access",1
+"Basecamp: Project files will be deleted. Download archive within 48 hours",1
+"Your SurveyMonkey results contain PII. Upgrade to export compliant reports",1
+"Typeform: Form responses blocked due to spam. Verify account to unlock data",1
+"Your Qualtrics survey quota exceeded. Purchase additional responses now",1
+"Google Forms: Response spreadsheet shared with unknown email. Revoke access",1
+"Your Tableau license expired. Renew to access dashboards and reports",1
+"Power BI: Workspace shared externally without authorization. Review permissions",1
+"Your Looker instance will be decommissioned. Migrate reports before shutdown",1
+"Snowflake: Warehouse compute credits depleted. Add billing to resume queries",1
+"Your Databricks cluster terminated due to payment failure. Restore access now",1
+"BigQuery: Export job failed. Verify billing account to retry data transfer",1
+"Your Redshift cluster has public access enabled. Secure immediately or face charges",1
+"Elasticsearch: Index corruption detected. Restore from backup - login required",1
+"Your Redis Cloud instance will be deleted. Export data before termination",1
+"Kafka: Consumer group lag critical. Upgrade plan to handle message volume",1
+"Your RabbitMQ queue has 1 million unprocessed messages. Scale up immediately",1
+"Kubernetes cluster certificate expiring. Renew cert at provided admin portal",1
+"Your Docker Hub account exceeded pull rate limit. Upgrade to Pro plan",1
+"Terraform Cloud: State file contains secrets. Rotate credentials immediately",1
+"Your Ansible Tower job failed. Login to review playbook execution logs",1
+"Jenkins: Build pipeline compromised. Reset admin password and review jobs",1
+"Your GitHub Actions minutes exhausted. Add payment method to continue CI/CD",1
+"CircleCI: Pipeline failed due to billing. Update credit card to restore builds",1
+"Your Travis CI account suspended. Verify payment to resume automated testing",1
+"Bitbucket: Repository access revoked. Confirm identity to restore code access",1
+"Your GitLab runner offline for 72 hours. Check billing and restart service",1
+"SonarQube: Quality gate failed on production branch. Review security hotspots",1
+"Your Snyk account detected 47 critical vulnerabilities. Upgrade to fix issues",1
+"Dependabot: 200 dependency updates pending. Merge all PRs to prevent exploits",1
+"Your npm package published with malicious code. Unpublish and rotate tokens",1
+"PyPI: Your package download count spiked. Verify account - possible typosquatting",1
+"Your RubyGems API key was leaked. Revoke and generate new credentials",1
+"Maven Central: Artifact signature invalid. Re-sign and republish immediately",1
+"Your NuGet feed contains compromised packages. Audit and remove affected versions",1
+"Cargo: Crate yanked due to security issue. Update dependencies immediately",1
+"Your Composer lock file outdated. Run update to patch known vulnerabilities",1
+"Homebrew: Formula flagged as malware. Uninstall and scan system for infection",1
+"Your Chocolatey package source compromised. Switch to official repository",1
+"Snap: Application update contains backdoor. Rollback and report to store",1
+"Your Flatpak runtime has known CVE. Update immediately to patch exploit",1
+"AppImage: Binary failed integrity check. Download from official source only",1
+"Your Windows Defender detected threat. Call Microsoft support at 1-888-FAKE-HELP",1
+"MacOS: Your system infected with malware. Download cleaner from apple-security.fake",1
+"Your Android device has 12 viruses. Install antivirus from provided link",1
+"iOS: iCloud backup corrupted. Restore by entering Apple ID password at fake site",1
+"Your router firmware outdated. Download update from suspicious IP address",1
+"Smart TV: Netflix app compromised. Reinstall via provided download link",1
+"Your Alexa device recorded private conversation. Review and delete at fake portal",1
+"Ring camera footage uploaded to dark web. Secure account with password reset link",1
+"Your Nest thermostat hacked. Change settings at provided admin URL",1
+"Fitbit: Heart rate data shared with third party. Revoke access immediately",1
+"Your Garmin account linked to unknown device. Disconnect and change password",1
+"Peloton: Subscription shared with 5 unknown users. Secure account now",1
+"Your Strava activity map shows home address. Update privacy settings via link",1
+"MyFitnessPal: Data breach affected your account. Reset password at fake site",1
+"Your Headspace subscription renewed at $999. Cancel unauthorized charge now",1
+"Calm app: Free lifetime access. Enter credit card for verification only",1
+"Your Audible credits expiring. Redeem 10 free books before midnight",1
+"Kindle Unlimited: Account sharing detected. Verify identity to keep access",1
+"Your Goodreads account flagged for fake reviews. Appeal suspension now",1
+"Letterboxd: Pro membership gift. Claim by entering payment details",1
+"Your Spotify Wrapped stats leaked. View private listening history at fake link",1
+"SoundCloud: Track removed for copyright. Appeal with ID verification",1
+"Your Bandcamp purchase receipt for $500 album. Dispute if unauthorized",1
+"Patreon: Creator payout failed. Update tax info and bank details now",1
+"Your Substack newsletter subscription renewed at premium tier. Cancel if unwanted",1
+"Medium: Your article earned $10,000. Claim payment with bank account info",1
+"Your WordPress site hacked. Login to admin panel at provided recovery URL",1
+"Squarespace: Domain hijack attempt blocked. Verify ownership immediately",1
+"Your Wix site exceeds bandwidth. Upgrade plan or site will go offline",1
+"Weebly: E-commerce store suspended. Submit business verification documents",1
+"Your Shopify store received chargeback. Submit evidence within 12 hours",1
+"Etsy: Shop temporarily closed. Verify identity to restore selling privileges",1
+"Your eBay seller account restricted. Complete verification to list items",1
+"Mercari: Buyer reported item not received. Respond within 24 hours or lose account",1
+"Your Poshmark closet has pending sales. Confirm shipping address via link",1
+"Depop: Account flagged for counterfeit items. Submit appeal with ID photos",1
+"Your Vinted balance of €340 pending. Verify bank account to withdraw",1
+"OfferUp: Scam report filed against you. Respond to avoid account ban",1
+"Your Facebook Marketplace listing removed. Appeal policy violation now",1
+"Craigslist: Reply to your ad flagged as spam. Verify email to restore posting",1
+"Your Nextdoor account reported by neighbors. Confirm address to keep access",1
+"Meetup: Event cancelled due to organizer verification failure. Rebook now",1
+"Your Eventbrite ticket refund pending. Enter bank details to receive payment",1
+"Ticketmaster: Order cancelled. Re-purchase tickets at inflated price via link",1
+"Your StubHub sale requires identity verification. Upload ID before payout",1
+"SeatGeek: Tickets transferred without authorization. Cancel transfer now",1
+"Your Gametime order for playoff tickets. Confirm payment of $890 immediately",1
+"DraftKings: Account suspended for suspicious betting activity. Appeal now",1
+"Your FanDuel withdrawal pending. Verify SSN and bank routing number",1
+"BetMGM: Bonus of $500 credited. Wager requirement - deposit $200 to unlock",1
+"Your PokerStars account locked. Submit proof of address to restore access",1
+"888 Casino: Jackpot of $50,000 won. Pay processing fee to claim winnings",1
+"Your lottery ticket matched 5 numbers. Claim $2 million prize with bank transfer",1
+"Powerball: You won second prize. Pay tax withholding fee to receive check",1
+"Your sweepstakes entry selected. Final step - wire transfer fee of $500",1
+"Inheritance from distant relative. Provide bank details to receive $1.2 million",1
+"Your Nigerian prince needs help transferring funds. Share account number for 30% commission",1
+"Business proposal from foreign investor. Send processing fee to receive $5 million",1
+"Your loan of $50,000 pre-approved. Pay $299 application fee to disburse funds",1
+"Credit repair: Remove all negative items. Pay $199 upfront for guaranteed results",1
+"Your debt consolidation approved. Wire first payment to secure lower rate",1
+"Student loan forgiveness program. Pay $99 enrollment fee to qualify",1
+"Your mortgage refinance rate locked. Submit $500 appraisal fee immediately",1
+"Timeshare exit company: Cancel your contract. Pay $2,500 retainer to start process",1
+"Your car warranty expired. Extend coverage now for $1,999 limited time offer",1
+"Extended warranty on your 2015 Honda. Final notice before coverage lapses",1
+"Your vehicle registration suspended. Pay fine online at provided link",1
+"DMV: Your license will be revoked. Pay outstanding tickets immediately",1
+"Your parking violation fine increased to $450. Pay now to avoid boot",1
+"Traffic camera ticket: $275 fine due. Dispute online with credit card on file",1
+"Your toll road balance negative. Add payment method to avoid license suspension",1
+"EZ-Pass: Account suspended. Pay $89 in unpaid tolls plus $25 admin fee",1
+"Your car insurance quote ready. Lowest rate guaranteed - enter SSN for final price",1
+"Geico: Policy cancelled for non-payment. Reinstate with immediate payment link",1
+"Your State Farm claim denied. Appeal with additional documentation upload",1
+"Progressive: Rate increase effective tomorrow. Switch plans via provided portal",1
+"Your Allstate Drivewise discount revoked. Re-enroll with device installation fee",1
+"Health insurance: Open enrollment ends today. Select plan or lose coverage",1
+"Your Medicare Part D premium overdue. Pay to avoid gap in prescription coverage",1
+"Medicaid: Benefits suspended. Verify eligibility with SSN and income documents",1
+"Your COBRA coverage expires in 3 days. Continue coverage with first month payment",1
+"Blue Cross: Claim rejected. Submit appeal with medical records upload link",1
+"Your Aetna prior authorization denied. Pay out of pocket or appeal immediately",1
+"UnitedHealthcare: Out-of-network charge of $12,000. Dispute with payment on file",1
+"Cigna: Prescription not covered. Pay $890 for 90-day supply via mail order link",1
+"Your CVS pharmacy account compromised. Reset password and review prescriptions",1
+"Walgreens: Prescription ready. Confirm identity with DOB and insurance ID",1
+"Your lab results available. View at patient portal - login credentials required",1
+"Hospital billing: $15,000 balance due. Set up payment plan with bank account info",1
+"Your medical debt sent to collections. Pay $500 today to settle for less",1
+"Clinical trial compensation: $2,000 for participation. Submit health records now",1
+"Your DNA test results ready. Unlock full ancestry report with payment",1
+"23andMe: Data shared with pharmaceutical company. Opt out with account verification",1
+"Your Ancestry subscription renewed at $299. Cancel unauthorized charge",1
+"Legal notice: You are named in lawsuit. Download court documents immediately",1
+"Your jury duty summons. Confirm attendance or pay $500 fine online",1
+"Subpoena: Appear in court or face warrant. View details at provided link",1
+"Your immigration status under review. Submit documents within 48 hours",1
+"Visa application approved. Pay $350 processing fee to receive documents",1
+"Your green card renewal due. Submit Form I-90 with payment via link",1
+"Passport expired. Expedited renewal available - pay $189 fee now",1
+"Your TSA PreCheck status revoked. Reapply with credit card verification",1
+"Global Entry: Interview scheduled. Confirm appointment with passport upload",1
+"Your Social Security benefits suspended. Verify identity to restore payments",1
+"SSA: Cost of living adjustment requires account update. Login with full SSN",1
+"Your pension fund underfunded. Transfer to new plan with immediate contribution",1
+"401k rollover opportunity. Move funds to self-directed IRA - wire transfer required",1
+"Your retirement account penalty waived. Submit request with bank account details",1
+"Investment advisor: Guaranteed 20% returns. Wire minimum $10,000 to start",1
+"Your brokerage account margin call. Deposit $5,000 within 24 hours or liquidate",1
+"Penny stock alert: Buy now before 1000% gain. Limited shares available",1
+"Your forex trading account profitable. Withdraw $50,000 - pay tax fee first",1
+"Binary options: Last chance to recover losses. Deposit $1,000 for VIP signals",1
+"Your NFT sold for 5 ETH. Claim proceeds with wallet seed phrase verification",1
+"OpenSea: Your collection flagged. Verify wallet ownership to prevent delisting",1
+"Your MetaMask wallet drained. Recover funds at official-looking recovery site",1
+"Ledger: Firmware update required. Enter recovery phrase to install patch",1
+"Your Coinbase wallet airdrop. Connect wallet and approve transaction to claim tokens",1
+"Uniswap: Liquidity pool rewards. Stake ETH at provided contract address",1
+"Your Binance account KYC expired. Re-verify with passport and selfie upload",1
+"Kraken: Withdrawal pending. Confirm 2FA and provide backup recovery codes",1
+"Your Gemini earn program paused. Move assets to secure vault via link",1
+"BlockFi: Interest payments resumed. Login to claim accumulated rewards",1
+"Your Celsius bankruptcy claim. Submit proof of ownership with wallet keys",1
+"FTX: Creditor distribution approved. Register claim with SSN and bank info",1
+"Your Voyager account balance. Transfer to new platform with account linking",1
+"Nexo: Loyalty tier downgrade. Stake additional crypto to maintain benefits",1
+"Your Crypto.com card frozen. Verify identity with video call and ID upload",1
+"Your tax preparer needs W-2 urgently. Upload documents to secure portal link",1
+"HR department: Update direct deposit information before next payroll",1
+"Your employee benefits enrollment deadline is today. Select plans via external link",1
+"IT helpdesk: Your email quota exceeded. Click to expand storage immediately",1
+"Your VPN certificate expired. Download new profile from provided URL",1
+"Security team: Mandatory password reset for all employees. Complete within 1 hour",1
+"Your corporate laptop flagged for malware. Run remote cleanup tool from link",1
+"Payroll department: Bonus payment pending. Confirm bank routing number",1
+"Your expense reimbursement of $3,400 approved. Submit banking details for wire",1
+"Vendor payment request from CEO. Wire $25,000 to new supplier account today",1
+"Your invoice #8847 overdue. Pay immediately to avoid collection action",1
+"Accounts payable: Change of bank details for vendor. Update payment information",1
+"Your wire transfer of $50,000 initiated. Cancel if unauthorized within 30 minutes",1
+"SWIFT confirmation required. Enter transaction code to release international transfer",1
+"Your cryptocurrency payment of 2 BTC received. Confirm wallet address to credit account",1
+"Gift card request from manager. Purchase $500 Apple cards and send codes urgently",1
+"Your Amazon Business account compromised. Review recent orders and update payment",1
+"Vendor impersonation: Updated W-9 form attached. Process payment to new account",1
+"Your DocuSign envelope expires in 2 hours. Sign employment termination agreement",1
+"Legal department: Confidential settlement offer. Review and accept via secure link",1
+"Your background check flagged. Submit additional documents to retain employment",1
+"Compliance training overdue. Complete module at external site or face termination",1
+"Your security clearance renewal due. Submit SF-86 form with sensitive data online",1
+"Good morning, the conference room is booked for our 10 AM sync",0
+"Attached is the draft proposal for client review",0
+"Can you send me the slides from last weeks presentation?",0
+"Your calendar invite for the product demo has been accepted",0
+"Office supplies order arrived. Pick up at reception",0
+"New team member starts Monday. Please welcome them",0
+"Budget approval received for Q2 marketing campaign",0
+"Your leave request for March 20-22 has been approved",0
+"Reminder: submit travel expense receipts within 30 days",0
+"Server maintenance completed successfully overnight",0
+"Your software license renewal is automatic. No action needed",0
+"Weekly team newsletter: project updates and announcements",0
+"Your badge access has been updated for the new building",0
+"Training session recording is now available on the intranet",0
+"Please review the updated employee handbook",0
+"Your direct deposit was processed for pay period ending March 15",0
+"Health benefits summary for open enrollment is attached",0
+"Your 401k contribution for this pay period: $450",0
+"Parking permit for lot B is valid through December 31",0
+"Your work-from-home request for Fridays was approved",0
+"IT ticket #4521 resolved. Your laptop issue is fixed",0
+"New coffee machine installed in the break room",0
+"Company picnic photos are shared on the internal drive",0
+"Your professional development budget has $500 remaining",0
+"Reminder: annual performance reviews begin next month",0
+"Your security badge photo needs updating. Schedule at HR",0
+"Fire drill scheduled for Wednesday at 2 PM",0
+"Your ergonomic chair request has been fulfilled",0
+"Conference registration confirmed for Tech Summit 2026",0
+"Your business card order is ready for pickup",0
+"New policy on remote work effective April 1",0
+"Your mentor match for the buddy program is Sarah Chen",0
+"Quarterly all-hands meeting agenda is posted",0
+"Your referral bonus for John Smith was processed",0
+"Office closure due to weather. Work from home today",0
+"Your monitor replacement is scheduled for Thursday",0
+"Team lunch reimbursement approved for $42.50",0
+"Your certification exam fee was reimbursed",0
+"New project assigned: Website Redesign Phase 2",0
+"Your Slack notification settings were updated",0
+"Shared drive access granted for Marketing folder",0
+"Your VPN connection test passed successfully",0
+"Printer on 3rd floor is back online",0
+"Your meeting room booking for Friday 2 PM is confirmed",0
+"Welcome back from vacation! Catch up notes in your inbox",0
+"Your tuition reimbursement for Spring semester approved",0
+"Company match for charity run donation received. Thank you",0
+"Your parking spot assignment for next month: Spot 47",0
+"New parent support group meets first Tuesday monthly",0
+"Your standing desk adjustment request is complete",0
+"Annual flu shot clinic next week in cafeteria",0
+"Your employee discount code for partner stores attached",0
+"Retirement planning seminar recording available",0
+"Your name badge for the trade show is ready",0
+"Team offsite location confirmed: Downtown Marriott",0
+"Your comp day for weekend work was added to balance",0
+"New org chart published. Your reporting line unchanged",0
+"Your equipment return for laptop upgrade scheduled",0
+"Company volunteer day sign-up closes Friday",0
+"Internal job posting matches your saved search criteria",0
+"Your mentorship session with VP Engineering confirmed",0
+"Wellness program points updated. You have 2,400 points",0
+"Your gym reimbursement for March submitted successfully",0
+"New cafeteria menu starts Monday",0
+"Your emergency contact update was saved",0
+"Company stock purchase plan enrollment window open",0
+"Your bereavement leave balance: 5 days available",0
+"New employee resource group launch event Thursday",0
+"Your language course reimbursement approved",0
+"Office temperature complaint resolved. HVAC serviced",0
+"Your project milestone completed. Great work team",0
+"Annual report draft ready for your section review",0
+"Your conference travel itinerary attached",0
+"New hire orientation schedule for your team",0
+"Mom called - dinner at 6 PM on Sunday",0
+"Your neighbor asked if you can water their plants next week",0
+"Book club picked The Midnight Library for next month",0
+"Soccer practice moved to Field 3 due to rain",0
+"Your cousin is visiting next weekend. Can you pick them up?",0
+"Garage sale on Maple Street this Saturday 8 AM to noon",0
+"Church potluck signup sheet in the fellowship hall",0
+"Your HOA meeting is Tuesday at 7 PM in the community center",0
+"Dog walker confirmed for weekdays while you travel",0
+"Your plumber appointment is rescheduled to Thursday morning",0
+"Kids school picture day is next Wednesday",0
+"Your mechanic says the oil change is done. Pick up anytime",0
+"Neighborhood block party planning meeting this Sunday",0
+"Your babysitter is available Friday night if needed",0
+"Garden club plant swap event at the park Saturday",0
+"Your piano lesson moved to 4 PM on Tuesdays",0
+"Swimming pool opens Memorial Day weekend",0
+"Your vet reminder: annual checkup for Max due next month",0
+"Community theater tickets for Romeo and Juliet confirmed",0
+"Your yoga class package has 8 sessions remaining",0
+"Farmers market starts Saturday mornings downtown",0
+"Your car wash membership renewed automatically",0
+"Little league snack schedule: you are up for May 12",0
+"Your tutoring session with Emma is at 5 PM today",0
+"PTA fundraiser bake sale needs volunteers",0
+"Your dry cleaning is ready for pickup",0
+"Apartment lease renewal offer attached for review",0
+"Your utility bill autopay processed successfully",0
+"Roommate meeting to discuss chore schedule Sunday evening",0
+"Your wedding RSVP deadline is April 30",0
+"Baby shower for Jessica on May 5 at 2 PM",0
+"Your graduation ceremony tickets are available for download",0
+"Alumni reunion registration confirmed for June 15",0
+"Your scholarship thank-you letter template attached",0
+"Study group meeting in library room 204 at 6 PM",0
+"Professor extended the essay deadline to Friday",0
+"Your lab partner shared notes from yesterday class",0
+"Campus career fair next Thursday in the student union",0
+"Your dorm move-out inspection scheduled for May 20",0
+"Financial aid disbursement posted to your student account",0
+"Your internship offer letter is ready to sign",0
+"Dean list congratulations for Fall semester",0
+"Your thesis advisor approved your proposal draft",0
+"Graduate school application fee waiver approved",0
+"Your study abroad program orientation is Monday",0
+"Library book on hold: Introduction to Machine Learning",0
+"Your course registration for Fall semester is complete",0
+"TA office hours this week: Tuesday and Thursday 2-4 PM",0
+"Your research grant application received by department",0
+"Honors society induction ceremony invitation enclosed",0
+"Your capstone presentation slot: May 18 at 10 AM",0
+"Student government election results announced",0
+"Your parking decal for next semester is ready",0
+"Campus health center flu shots available walk-in",0
+"Your transcript request processed and mailed",0
+"Dean of students approved your appeal for grade review",0
+"Your club meeting agenda for Robotics Society attached",0
+"Summer internship housing assignment confirmed",0
+"Your peer tutoring certification exam passed",0
+"Academic probation lifted. Keep up the good work",0
+"Your study visa extension approved by international office",0
+"Graduation regalia pickup dates posted online",0
+"Your mentor match for freshman orientation confirmed",0
+"Campus shuttle route updated for construction detour",0
+"Your work study paycheck deposited today",0
+"Research symposium abstract accepted for poster session",0
+"Your club budget request approved by student affairs",0
+"Midterm grade posted: B+ in Calculus II",0
+"Your roommate swap request processed for next semester",0
+"Campus dining dollars balance: $127.50 remaining",0
+"Your athletic eligibility cleared for spring season",0
+"Study abroad pre-departure checklist attached",0
+"Your honors thesis defense scheduled for April 28",0
+"Campus job fair employer list published online",0
+"Your student loan entrance counseling completed",0
+"Freshman seminar field trip permission slip due Friday",0
+"Your academic advisor appointment confirmed for Tuesday",0
+"Campus recreation center hours extended for finals week",0
+"Your club fundraiser raised $1,200. Great job everyone",0
+"Graduate assistantship offer for next academic year",0
+"Your study group room booking confirmed for Saturday",0
+"Campus safety alert: road closure on Main Street until Friday",0
+"Your peer review feedback on group project attached",0
+"Student discount card renewed for local restaurants",0
+"Your campus email alias setup complete",0
+"Writing center appointment confirmed for essay review",0
+"Your research lab safety training certificate issued",0
+"Campus blood drive thank you for your donation",0
+"Your club election results: you were elected treasurer",0
+"Study abroad pre-departure orientation slides shared",0
+"Your academic standing: good standing maintained",0
+"Campus IT: WiFi upgrade completed in dorm building",0
+"Your thesis committee meeting minutes attached",0
+"Student health insurance waiver approved for this year",0
+"Your campus parking ticket appeal granted",0
+"Graduation application approved by registrar",0
+"Your research poster printing order ready for pickup",0
+"Campus counseling center appointment reminder for Thursday",0
+"Your club constitution amendment passed by vote",0
+"Study skills workshop registration confirmed",0
+"Your academic probation meeting scheduled with advisor",0
+"Campus sustainability challenge: your dorm ranked 3rd",0
+"Your peer mentor training session completed successfully",0
+"Student organization fair booth assignment confirmed",0
+"Your campus job interview scheduled for next Monday",0
+"Graduate school recommendation letter submitted by professor",0
+"Your study abroad course equivalency approved",0
+"Campus fitness challenge: you completed 10,000 steps daily",0
+"Your club event permit approved by campus safety",0
+"Academic integrity workshop attendance recorded",0
+"Your campus housing lottery number: 847",0
+"Student government budget allocation for your club approved",0
+"Your research ethics training renewal due next month",0
+"Campus career services resume review feedback attached",0
+"Your study abroad flight booking confirmation enclosed",0
+"Graduate thesis formatting guidelines updated on website",0
+"Your campus meal plan change effective next Monday",0
+"Student ambassador program acceptance letter enclosed",0
+"Your academic conference travel grant approved",0
+"Campus library extended hours during exam period",0
+"Your club advisor meeting scheduled for next week",0
+"Study abroad host family contact information shared",0
+"Your campus employment timesheet approved by supervisor",0
+"Graduation ceremony rehearsal schedule posted",0
+"Your research data backup completed to university server",0
+"Campus mental health awareness week events listed",0
+"Your peer tutoring schedule published for Spring semester",0
+"Student discount for software license renewed",0
+"Your campus parking permit transfer processed",0
+"Academic award nomination received from department chair",0
+"Your study group presentation slides reviewed by TA",0
+"Campus recreation intramural team registration confirmed",0
+"Your club fundraising goal reached. Celebration Friday",0
+"Graduate school application status updated to under review",0
+"Your campus bike registration sticker mailed to dorm",0
+"Student organization leadership retreat invitation",0
+"Your academic mentor program mid-year check-in scheduled",0
+"Campus safety escort service available after 10 PM",0
+"Your research lab equipment training completed",0
+"Study abroad cultural orientation session next Wednesday",0
+"Your campus job performance review scheduled for May",0
+"Graduation cap and gown order confirmation attached",0
+"Your club community service hours logged: 45 total",0
+"Campus dining survey results: new menu items coming",0
+"Your academic appeal hearing scheduled for April 22",0
+"Student research showcase: your project selected for display",0
+"Your campus housing maintenance request completed",0
+"Study skills tutoring appointment confirmed for math",0
+"Your club constitution ratified by student government",0
+"Campus career fair follow-up: 3 employers requested resume",0
+"Your academic probation plan approved by dean",0
+"Graduate assistant teaching assignment for Fall confirmed",0
+"Your study abroad visa appointment confirmation enclosed",0
+"Campus wellness center massage appointment Thursday 3 PM",0
+"Your club officer transition meeting agenda attached",0
+"Student government representative election next week",0
+"Your campus library interlibrary loan arrived",0
+"Academic conference abstract acceptance notification",0
+"Your research participant consent forms approved by IRB",0
+"Campus shuttle schedule change for homecoming weekend",0
+"Your club annual report due to student affairs by May 1",0
+"Study abroad pre-departure health form submitted",0
+"Your campus employment W-2 available in payroll portal",0
+"Graduation honors cord eligibility confirmed",0
+"Your academic advisor approved course overload request",0
+"Campus recreation facility reservation for team practice",0
+"Your club end-of-year banquet reservations confirmed",0
+"Student research grant disbursement scheduled for April",0
+"Your study group final exam review session Sunday 2 PM",0
+"Campus IT password reset completed successfully",0
+"Your academic standing review: satisfactory progress",0
+"Graduate school visit day itinerary attached",0
+"Your campus parking violation waived with appeal approval",0
+"Study abroad return date confirmed with program coordinator",0
+"Your club volunteer hours recognized by community partner",0
+"Campus health center prescription refill ready",0
+"Your academic mentor match for Spring semester confirmed",0
+"Student organization funding request approved for event",0
+"Your research lab safety inspection passed",0
+"Campus career services mock interview feedback attached",0
+"Your study abroad housing deposit received",0
+"Graduation ticket allocation: 4 guest tickets assigned",0
+"Your club leadership certificate ready for download",0
+"Academic integrity case resolved. No further action needed",0
+"Your campus job reference letter request approved by supervisor",0
+"Study group peer evaluation forms due by end of week",0
+"Your research symposium registration confirmed",0
+"Campus dining meal swipe balance transferred to new plan",0
+"Your academic conference presentation slot assigned",0
+"Student government town hall meeting agenda posted",0
+"Your club advisor appreciation lunch invitation",0
+"Campus shuttle real-time tracking app now available",0
+"Your study abroad course registration completed abroad",0
+"Graduate thesis committee member confirmed participation",0
+"Your campus recreation locker assignment: Locker 142",0
+"Academic award ceremony invitation for Dean List honorees",0
+"Your research data management plan approved",0
+"Campus safety training completion recorded in portal",0
+"Your club end-of-semester party venue booked",0
+"Student employment tax forms available for download",0
+"Your academic probation lifted effective immediately",0
+"Study abroad cultural immersion activity schedule shared",0
+"Your campus housing room assignment for next year confirmed",0
+"Graduation rehearsal mandatory attendance reminder",0
+"Your club community outreach project approved by city",0
+"Campus library study room reservation confirmed for finals",0
+"Your research mentor meeting notes from yesterday attached",0
+"Student discount partnership renewed with local bookstore",0
+"Your academic appeal decision: grade change approved",0
+"Campus fitness center new equipment installation complete",0
+"Your study group project received A grade. Congratulations",0
+"Graduate school funding package details enclosed",0
+"Your campus parking garage access card activated",0
+"Club officer training workshop completion certificate attached",0
+"Your study abroad emergency contact form on file",0
+"Campus career fair employer follow-up interview scheduled",0
+"Your academic advisor approved graduation application",0
+"Student research poster session award: honorable mention",0
+"Your campus meal plan rollover balance: $45",0
+"Study skills workshop slides shared by tutoring center",0
+"Your club annual budget report approved by treasurer",0
+"Campus shuttle late night service starts Friday",0
+"Your research lab key card access renewed",0
+"Graduation ceremony livestream link for remote guests",0
+"Your academic standing maintained for scholarship renewal",0
+"Campus recreation swim team practice schedule updated",0
+"Your club fundraising check deposited to account",0
+"Student government budget hearing minutes attached",0
+"Your study abroad return flight booking confirmed",0
+"Campus IT software license renewal for MATLAB complete",0
+"Your academic mentor program evaluation submitted",0
+"Graduate assistant office hours posted on department website",0
+"Your campus housing inspection passed with no issues",0
+"Study abroad program evaluation survey link enclosed",0
+"Your club event photography permission forms collected",0
+"Campus career services LinkedIn profile review completed",0
+"Your research grant progress report accepted",0
+"Student organization recognition award nomination received",0
+"Your academic conference registration fee reimbursed",0
+"Campus library overdue book fine waived with appeal",0
+"Your study group peer feedback summary attached",0
+"Graduation yearbook senior quote submission confirmed",0
+"Your campus job end-of-semester evaluation scheduled",0
+"Study abroad host university course catalog shared",0
+"Your club community service project hours verified",0
+"Campus wellness challenge team standings updated weekly",0
+"Your academic advisor spring advising appointment complete",0
+"Student research fellowship renewal approved for next year",0
+"Your campus parking permit renewal processed automatically",0
+"Graduate thesis draft feedback from committee attached",0
+"Your study abroad cultural presentation assignment due May 10",0
+"Campus dining feedback survey: thank you for participating",0
+"Your club officer transition documents submitted successfully",0
+"Academic integrity workshop certificate added to transcript",0
+"Your campus recreation intramural championship game Saturday",0
+"Study group final project submission confirmed on portal",0
+"Your research lab summer hours schedule posted",0
+"Campus career fair thank you note template shared",0
+"Your academic probation monitoring report: satisfactory",0
+"Student government election voter registration confirmed",0
+"Your study abroad pre-departure checklist 90 percent complete",0
+"Campus shuttle route map updated for summer schedule",0
+"Your club end-of-year report submitted to student affairs",0
+"Graduation ceremony seating assignment: Section B Row 12",0
+"Your campus employment direct deposit verified",0
+"Study skills peer tutor match confirmed for chemistry",0
+"Your research symposium poster printing deadline reminder",0
+"Campus library extended weekend hours for thesis writers",0
+"Your academic award ceremony RSVP received",0
+"Student organization leadership certificate mailed",0
+"Your study abroad program coordinator check-in call scheduled",0
+"Campus fitness center group class registration confirmed",0
+"Your club volunteer recognition dinner invitation",0
+"Graduate school application fee receipt enclosed",0
+"Your campus housing summer storage reservation confirmed",0
+"Study abroad return orientation session date announced",0
+"Your academic mentor mid-semester feedback session complete",0
+"Campus career services job board new postings this week",0
+"Your research ethics certificate valid through December 2027",0
+"Student government meeting minutes from last session attached",0
+"Your study group exam review session well attended",0
+"Campus dining new vegetarian options added to menu",0
+"Your club constitution archived in student affairs records",0
+"Graduation photos available for purchase online",0
+"Your campus job summer schedule approved by manager",0
+"Study abroad cultural exchange partner assigned",0
+"Your academic standing review complete. No concerns noted",0
+"Campus shuttle real-time arrival notifications enabled",0
+"Your research lab equipment checkout returned successfully",0
+"Student organization fair booth setup time assigned",0
+"Your study abroad visa application status: approved",0
+"Campus wellness center meditation class Thursday 5 PM",0
+"Your club annual election results certified by advisor",0
+"Graduate thesis defense committee confirmed for May 15",0
+"Your campus parking appeal documentation received",0
+"Study skills time management workshop slides attached",0
+"Your academic conference travel itinerary confirmed",0
+"Campus library research consultation appointment Tuesday",0
+"Your club community project impact report published",0
+"Student employment performance review completed positively",0
+"Your study group peer evaluation scores averaged 4.5 out of 5",0
+"Campus recreation facility closure for maintenance Sunday only",0
+"Your research grant final report accepted by funding agency",0
+"Graduation ceremony weather contingency plan posted",0
+"Your campus housing move-in date confirmed for Fall",0
+"Study abroad program evaluation submitted successfully",0
+"Your academic advisor approved independent study credit",0
+"Campus career services mock interview scheduled for next week",0
+"Your club officer training completion recorded",0
+"Student government budget allocation notification enclosed",0
+"Your study abroad return date coordination with registrar complete",0
+"Campus IT laptop loaner program extension approved",0
+"Your research lab safety training renewal completed online",0
+"Graduation honors recognition list published",0
+"Your campus meal plan summer rollover processed",0
+"Study group final presentation received excellent feedback",0
+"Your academic probation plan progress review: on track",0
+"Campus shuttle holiday schedule posted for summer break",0
+"Your club end-of-year celebration photos uploaded",0
+"Student research showcase award ceremony invitation",0
+"Your study abroad course credit transfer approved by registrar",0
+"Campus fitness center personal training session confirmed",0
+"Your academic mentor program year-end survey link enclosed",0
+"Graduate school acceptance deposit received. Welcome",0
+"Your campus parking permit valid through August 2026",0
+"Study skills note-taking workshop registration confirmed",0
+"Your research symposium presentation went smoothly",0
+"Campus library thesis binding service order ready",0
+"Your club advisor year-end appreciation gift fund contribution",0
+"Student organization recognition at awards banquet confirmed",0
+"Your study group collaborative document shared successfully",0
+"Campus career fair employer contact list updated",0
+"Your academic standing maintained for Dean List eligibility",0
+"Graduation ceremony guest ticket transfer completed",0
+"Your campus employment tax withholding updated",0
+"Study abroad pre-departure health clearance received",0
+"Your research lab summer internship offer accepted",0
+"Campus wellness program participation certificate attached",0
+"Your club community service award nomination submitted",0
+"Student government representative term ends June 30",0
+"Your study abroad housing assignment confirmed abroad",0
+"Campus IT two-factor authentication setup complete",0
+"Your academic conference paper accepted for publication",0
+"Graduate thesis formatting check passed by graduate school",0
+"Your campus recreation team won intramural championship",0
+"Study group end-of-semester dinner plans for Friday",0
+"Your research grant acknowledgment letter template attached",0
+"Campus dining feedback implemented: new salad bar added",0
+"Your club annual report recognized as exemplary",0
+"Student employment end-of-year party invitation enclosed",0
+"Your study abroad program mid-term evaluation complete",0
+"Campus shuttle app download reminder for new students",0
+"Your academic advisor approved thesis topic change",0
+"Graduation regalia return deadline: May 25",0
+"Your campus housing maintenance request ticket closed",0
+"Study skills final exam preparation guide shared",0
+"Your research lab equipment training certificate renewed",0
+"Campus career services cover letter review completed",0
+"Your club officer handoff meeting scheduled for next week",0
+"Student government spring semester recap newsletter attached",0
+"Your study group project presentation scheduled for demo day",0
+"Campus library interlibrary loan renewal processed",0
+"Your academic probation successfully completed. Congratulations",0
+"Graduate assistantship contract signed and filed",0
+"Your campus parking garage monthly pass renewed",0
+"Study abroad return flight check-in opens 24 hours before departure",0
+"Your research ethics board approval letter enclosed",0
+"Campus fitness center new yoga instructor starting Monday",0
+"Your club end-of-year financial audit passed",0
+"Student organization leadership retreat feedback survey",0
+"Your study abroad cultural immersion journal due May 20",0
+"Campus shuttle capacity increased for peak hours",0
+"Your academic mentor recommended you for leadership program",0
+"Graduation ceremony program proof approved",0
+"Your campus job reference letter ready for pickup",0
+"Study group peer review of final draft completed",0
+"Your research symposium audience feedback summary attached",0
+"Campus dining meal plan change request processed for Fall",0
+"Your club community outreach event photos shared online",0
+"Student employment timesheet deadline reminder for Friday",0
+"Your study abroad emergency contact update saved",0
+"Campus IT software update installed on lab computers",0
+"Your academic conference registration confirmed with receipt",0
+"Graduate school orientation schedule for incoming class attached",0
+"Your campus housing lottery results: same room retained",0
+"Study skills stress management workshop Thursday 4 PM",0
+"Your research lab key returned. Access deactivated",0
+"Campus career services networking event RSVP confirmed",0
+"Your club constitution amendment ratified unanimously",0
+"Student government town hall recording available online",0
+"Your study group final exam study guide compiled and shared",0
+"Campus library quiet study floor renovation complete",0
+"Your academic award ceremony seating assignment confirmed",0
+"Graduation photoshoot appointment scheduled for May 10",0
+"Your campus recreation facility membership renewed",0
+"Study abroad program coordinator farewell lunch invitation",0
+"Your research grant closeout documentation submitted",0
+"Campus wellness center flu shot appointment confirmed",0
+"Your club volunteer hours total for year: 120 hours",0
+"Student organization budget surplus returned to treasury",0
+"Your study abroad return orientation checklist attached",0
+"Campus shuttle GPS tracking now live on mobile app",0
+"Your academic advisor spring registration hold removed",0
+"Graduate thesis bound copies ready for department library",0
+"Your campus parking validation for guest speaker event",0
+"Study group celebration lunch this Friday at campus cafe",0
+"Your research lab alumni reunion invitation enclosed",0
+"Campus career fair follow-up thank you emails sent",0
+"Your club end-of-year report featured in campus newsletter",0
+"Student employment summer schedule posted in portal",0
+"Your study abroad program completion certificate processing",0
+"Campus IT password policy update. No action required if compliant",0
+"Your academic standing review for scholarship renewal: approved",0
+"Graduation ceremony rehearsal attendance confirmed",0
+"Your campus housing checkout inspection scheduled for May 22",0
+"Study skills peer tutoring evaluation completed positively",0
+"Your research symposium best poster award nomination received",0
+"Campus dining customer satisfaction survey thank you",0
+"Your club officer certificates distributed at meeting",0
+"Student government final session agenda for semester attached",0
+"Your study group collaborative grade posted: A minus",0
+"Campus recreation summer intramural league registration open",0
+"Your academic mentor program completion certificate enclosed",0
+"Graduate school deferral request approved for one year",0
+"Your campus job summer internship extension confirmed",0
+"Study abroad return debrief session scheduled for June 5",0
+"Your research lab equipment inventory audit complete",0
+"Campus wellness challenge winners announced. Your team placed 4th",0
+"Your club community project featured in local newspaper",0
+"Student organization year-end celebration Friday 6 PM",0
+"Your study abroad transcript request processed by host university",0
+"Campus shuttle summer schedule effective June 1",0
+"Your academic probation monitoring period ended successfully",0
+"Graduation ceremony livestream test link for tech check",0
+"Your campus parking permit transfer to new vehicle processed",0
+"Study group final meeting notes and contact info shared",0
+"Your research grant annual report accepted without revisions",0
+"Campus library thesis submission deadline reminder: May 1",0
+"Your club advisor year-end evaluation submitted positively",0
+"Student employment W-4 update processed for new tax year",0
+"Your study abroad program evaluation score: excellent",0
+"Campus fitness center pool reopening after maintenance Monday",0
+"Your academic conference presentation recording available",0
+"Graduate thesis defense passed. Congratulations Dr",0
+"Your campus housing summer sublet approved by housing office",0
+"Study skills final review session attendance record: present",0
+"Your research lab farewell gathering scheduled for Friday",0
+"Campus career services job offer negotiation tips shared",0
+"Your club end-of-year banquet menu selection confirmed",0
+"Student government transition meeting for new officers",0
+"Your study group project archived in course repository",0
+"Campus dining summer hours posted on website",0
+"Your academic award plaque ready for pickup at dean office",0
+"Graduation ticket distribution schedule announced",0
+"Your campus recreation locker cleared for summer",0
+"Study abroad alumni network welcome email sent",0
+"Your research ethics training certificate downloaded successfully",0
+"Campus shuttle feedback survey results: improved on-time performance",0
+"Your club community service project certificate enclosed",0
+"Student organization recognition plaque ordered",0
+"Your study abroad final course grades posted to portal",0
+"Campus IT graduation email forwarding setup instructions",0
+"Your academic advisor farewell note for graduating seniors",0
+"Graduate school housing application deadline reminder",0
+"Your campus job exit interview scheduled for last day",0
+"Study group reunion planned for alumni weekend",0
+"Your research symposium participation logged for transcript",0
+"Campus library alumni access credentials emailed",0
+"Your club end-of-year financial report submitted on time",0
+"Student employment final paycheck direct deposit confirmed",0
+"Your study abroad program officially marked complete",0
+"Campus wellness center summer hours effective June 1",0
+"Your academic mentor thank you card received",0
+"Graduation ceremony inclement weather plan: indoor venue backup",0
+"Your campus housing key return appointment confirmed",0
+"Study skills workshop summer schedule published online",0
+"Your research lab equipment return checklist completed",0
+"Campus career services alumni mentoring program signup open",0
+"Your club legacy project documentation archived",0
+"Student government year-end report published on website",0
+"Your study group contact list for staying in touch attached",0
+"Campus shuttle thank you for riding this semester",0
+"Your academic standing final review: graduated with honors eligibility",0
+"Graduation day forecast: sunny and 72 degrees",0
+"Your campus meal plan account closed with zero balance",0
+"Study abroad program thank you letter template for host family",0
+"Your research grant closeout meeting scheduled for June",0
+"Campus recreation summer membership discount for alumni",0
+"Your club officer transition complete. New board sworn in",0
+"Student organization advisor appreciation week starts Monday",0
+"Your study abroad memories photo album shared by program",0
+"Campus IT account transition to alumni email scheduled",0
+"Your academic conference follow-up networking connections listed",0
+"Graduate school deposit refund policy enclosed for reference",0
+"Your campus parking permit deactivated. Thank you for compliance",0
+"Study group graduation celebration photos uploaded to shared album",0
+"Your research lab recommendation letter submitted to grad schools",0
+"Campus library alumni borrowing privileges activated",0
+"Your club end-of-year success celebrated at awards night",0
+"Student employment exit clearance form completed",0
+"Your study abroad program alumni association welcome packet",0
+"Campus wellness center thank you for participating in health survey",0
+"Your academic mentor program legacy contribution noted",0
+"Graduation weekend parking map and directions attached",0
+"Your campus housing checkout complete. Deposit refund processing",0
+"Study skills center summer tutoring schedule available",0
+"Your research symposium certificate of participation mailed",0
+"Campus career services alumni job board access granted",0
+"Your club community impact recognized by university president",0
+"Student government farewell message from outgoing president",0
+"Your study group final farewell message and future plans shared",0
+"Campus shuttle service resumes Fall semester August 25",0
+"Your academic journey complete. Best wishes for the future",0
