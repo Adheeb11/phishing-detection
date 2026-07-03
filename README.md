@@ -19,7 +19,13 @@ phishing detection/
 │   └── emails.csv          # Training data (text + label)
 ├── model/
 │   └── phishing_model.pkl  # Saved model (created after training)
-├── detect_email.py         # Interactive email analyzer
+├── static/
+│   ├── css/style.css       # Frontend styles
+│   └── js/app.js           # Frontend logic
+├── templates/
+│   └── index.html          # Web UI
+├── app.py                  # Flask web server
+├── detect_email.py         # CLI email analyzer
 ├── train_model.py          # Train and save the model
 ├── requirements.txt        # Python dependencies
 └── README.md
@@ -31,6 +37,7 @@ phishing detection/
 - pandas
 - scikit-learn
 - joblib
+- flask
 
 ## Setup
 
@@ -51,7 +58,17 @@ This splits the data 80/20 for training and testing, prints accuracy and a confu
 
 Run this again whenever you update the dataset.
 
-## Analyzing an Email
+## Web Frontend
+
+Start the Flask server:
+
+```powershell
+python app.py
+```
+
+Open [http://127.0.0.1:5000](http://127.0.0.1:5000) in your browser, paste email content, and click **Analyze Email**. Results show the status, risk level, detected URLs, and suspicious keywords.
+
+## CLI Analyzer
 
 ```powershell
 python detect_email.py
